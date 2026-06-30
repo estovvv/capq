@@ -1,0 +1,18 @@
+{
+  "name": "capq",
+  "version": "0.3.0",
+  "description": "Queue caption jobs and track their state in a local JSON store.",
+  "type": "module",
+  "bin": {
+    "capq": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "author": "M. Lange",
+  "license": "MIT"
+}
