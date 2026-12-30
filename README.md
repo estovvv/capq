@@ -59,6 +59,12 @@ node --experimental-strip-types src/cli.ts status hero.png running --store q.jso
 node --experimental-strip-types src/cli.ts stats --json --store q.json
 ```
 
+Requeue a failed job so a worker picks it up again:
+
+```sh
+node --experimental-strip-types src/cli.ts status hero.png queued --store q.json
+```
+
 ## Project layout
 
 ```
